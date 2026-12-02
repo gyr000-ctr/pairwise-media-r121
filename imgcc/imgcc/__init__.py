@@ -1,1 +1,7 @@
-from .core import *  # noqa: F401,F403
+from .core import (
+    ConnectedComp,
+    InvalidAdjacencyError,
+    InvalidImageError,
+)
+
+__all__ = ["ConnectedComp", "InvalidAdjacencyError", "InvalidImageError"]
